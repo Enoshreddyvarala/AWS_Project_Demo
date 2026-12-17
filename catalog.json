@@ -1,0 +1,66 @@
+{
+  "buses": [
+    {
+      "id": "B1",
+      "name": "Super Luxury Bus",
+      "source": "Hyderabad",
+      "dest": "Bangalore",
+      "price": 800
+    },
+    {
+      "id": "B2",
+      "name": "Express Bus",
+      "source": "Chennai",
+      "dest": "Hyderabad",
+      "price": 700
+    }
+  ],
+  "trains": [
+    {
+      "id": "T1",
+      "name": "Rajdhani Express",
+      "source": "Hyderabad",
+      "dest": "Delhi",
+      "price": 1500
+    },
+    {
+      "id": "T2",
+      "name": "Shatabdi Express",
+      "source": "Chennai",
+      "dest": "Bangalore",
+      "price": 900
+    }
+  ],
+  "flights": [
+    {
+      "id": "F1",
+      "name": "Indigo 6E203",
+      "source": "Hyderabad",
+      "dest": "Dubai",
+      "price": 8500
+    },
+    {
+      "id": "F2",
+      "name": "Air India AI102",
+      "source": "Delhi",
+      "dest": "Singapore",
+      "price": 9500
+    }
+  ],
+  "hotels": [
+    {
+      "id": "H1",
+      "name": "Grand Palace",
+      "city": "Chennai",
+      "type": "Luxury",
+      "price": 4000
+    },
+    {
+      "id": "H2",
+      "name": "Budget Inn",
+      "city": "Hyderabad",
+      "type": "Budget",
+      "price": 1500
+    }
+  ]
+}

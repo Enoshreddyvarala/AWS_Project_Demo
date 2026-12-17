@@ -1,0 +1,6 @@
+Booking Successful!
+
+Booking ID: {{ booking.booking_id }}
+Transport: {{ booking.transport_id }}
+Seat: {{ booking.seat }}
+Price: ₹{{ booking.price }}
